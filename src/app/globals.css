@@ -126,3 +126,7 @@
     @apply font-sans;
     }
 }
+
+body{
+ padding-top: 80px;
+}
